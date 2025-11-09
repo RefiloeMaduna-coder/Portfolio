@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refiloe Maduna's Portfolio</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="mediaqueries.css"/>
+</head>
+<body>
+
+        <nav id="desktop-nav">
+            <div class="logo">Refiloe Maduna</div>
+         <div > <ul class="nav-links">
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          </div>
+        </nav>
+    
+        <nav id="hamburger-nav">
+        <div class="logo">Refiloe Maduna</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#profile" onclick="toggleMenu()">Profile</a></li>
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+     </nav>
+
+     <section id="profile">
+        <div class="section__pic-container">
+            <img src="./assets/refiloe_pic.jpg" alt="Refiloe Maduna Profile Picture "/>
+        </div>
+        <div class="section__text">
+        <p class="section__text__p1">Hello,I'm</p> 
+        <h1 class="title">Refiloe Maduna</h1>  
+        <p class="section__text__p2">Front End developer</p>
+        <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/CV Of Refiloe Maduna2025.docx')">Download CV</button>
+            <button class="btn btn-color-1" onclick="location.href='#contact'">Contact Details</button>
+        </div>
+            <div id="socials-container">
+                <img src="./assets/linkedin.png" alt="My LinkedIn profile"class="icon" onclick="location.href='https://www.linkedin.com/in/refiloe-maduna-b17408248?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'"/>
+                <img src="./assets/github.png" alt="My GitHub profile"class="icon" onclick="location.href='https://github.com/RefiloeMaduna-coder'"/>
+                
+            </div>
+    </div>
+    <p class="icon-arrow" onclick="location.href='./#about'" style="font-size: 2.5rem; cursor: pointer; animation: bounce 1s infinite;">👇</p>
+
+     </section>
+
+     <section id="about">
+        <p class="section__text__p1">Get To Know  More</p>
+        <h1 class="title">About Me</h1> 
+        <div class="section-container">
+
+            <div class="section__pic-container">
+                <img src="./assets/prof.jpg" alt="Profile Picture" class="about-pic"/>
+            </div>
+            <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="details-container">
+                        <img src="./assets/education-png-23447.png" alt="Education icon" class="icon"/>
+                        <h3>Education</h3>
+                        <p>3rd year<br/>Diploma of Information Technology<br/> Central University of Technology</p>
+                  </div>
+                    </div>
+                   
+                    <div class="text-container">
+                        Hello! I'm Refiloe Maduna, a developer with a keen interest in creating beautiful and functional web applications and mobile applications. I specialize in front-end development, as well a bit back-end development and mobile app development bringing designs to life with clean code.
+                        I aspire to create apps,websites that will bring change in the community by making life easier and accessible
+                    </div>
+            </div>
+        </div>
+        <div>
+             <p class="icon-arrow" onclick="location.href='./#education'" style="font-size: 2.5rem; cursor: pointer; animation: bounce 1s infinite;">👇</p>
+        </div>
+    </section>
+    <section id="education">
+
+        <p class="section__text__p1"></p>
+        <h1 class="title">Education</h1>
+        <div class="education-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="education-subtitle">Front-End Development Skills</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Skilled</p>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Skilled</p>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>C#</h3>
+                                <p>Basic</p>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>JavaScript</h3>
+                                <p>Skilled</p>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>Dart</h3>
+                                <p>Skilled</p>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/circle.png" alt="Skills icon" class="icon"/>
+                            <div>
+                                <h3>Flutter</h3>
+                                <p>Skilled</p>
+                                
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <p class="icon-arrow" onclick="location.href='./#projects'" style="font-size: 2.5rem; cursor: pointer; animation: bounce 1s infinite;">👇</p>
+    </section>
+      
+    <section id="projects">
+        <p class="section__text__p1">Browse My Recent </p>
+        <h1 class="title">Projects</h1>
+        <div class="education-details-container">
+            <div class="about-containers">
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="" alt="Project One" class="project-eng">
+                        
+                    </div>
+                    <h2 class="education-subtitle project-title">
+                        Project One
+                    </h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.github.com'">GitHub</button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://google.com'">Live Demo</button>
+                    </div>
+            </div><div class="details-container color-container">
+                <div class="article-container">
+                    <img src="" alt="Project One" class="project-eng">
+                    
+                </div>
+                <h2 class="education-subtitle project-title">
+                    Project Two
+                </h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.github.com'">GitHub</button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://google.com'">Live Demo</button>
+                </div>
+        </div>
+                <div class="details-container color-container">
+                        <div class="article-container">
+                            <img src="" alt="Project One" class="project-eng">
+                            
+                        </div>
+                        <h2 class="education-subtitle project-title">
+                            Project Three
+                        </h2>
+                        <div class="btn-container">
+                            <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.github.com'">GitHub</button>
+                            <button class="btn btn-color-2 project-btn" onclick="location.href='https://google.com'">Live Demo</button>
+                        </div>
+                </div>
+            </div>
+        </div>
+ <p class="icon-arrow" onclick="location.href='./#contact'" style="font-size: 2.5rem; cursor: pointer; animation: bounce 1s infinite;">👇</p>
+    </section>
+    <section id="contact">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/mail.png" alt="Email Icon" class="icon contact-icon"/>
+                <p><a href="mailto:refiloemaduma@gmail.com">refiloemaduma@gmail.com</a></p>
+                
+                    <div class="contact-info-container">
+                        <img src="./assets/linkedin.png" alt="LinkedIn Icon" class="icon contact-icon email-icon"/>
+                        <p><a href="https://www.linkedin.com/in/refiloe-maduna-b17408248?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a></p>
+                    </div>
+                </div>
+            
+        </div>
+        
+    </section>
+
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#profile">Profile</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                  </ul>
+
+            </div>
+        
+        </nav>
+        <p>Copyright &#169; 2025 Refiloe Maduna. All Rights Reserved.</p>
+    </footer>
+
+    
+<script src="script.js"></script>  
+  
+</body>
+</html>
